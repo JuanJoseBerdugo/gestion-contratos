@@ -1,0 +1,40 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 420px) {
+  .stats { grid-template-columns: 1fr; }
+}
+
+.stats__card {
+  background: #0d1117;
+  border: 1px solid #21262d;
+  padding: 14px 16px;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  border-radius: 2px;
+}
+
+.stats__card:hover {
+  border-color: #30363d;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+.stats__label {
+  font-size: 9px;
+  color: #484f58;
+  letter-spacing: 2px;
+}
+
+.stats__value {
+  font-weight: 700;
+  margin-top: 6px;
+  transition: opacity 0.3s;
+}
